@@ -27,7 +27,7 @@ function App() {
       <Header />
       <Navigation />
       <Popup isOpen={isOpen} onClose={closePopup} />
-      <main className="content">
+      <main className="content" id='top'>
         <About />
         <Photo photos={photos} />
         <Service />

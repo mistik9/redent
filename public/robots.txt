@@ -1,3 +1,6 @@
-# https://www.robotstxt.org/robotstxt.html
+<!-- filepath: c:\Users\mistik\redent\public\robots.txt -->
 User-agent: *
-Disallow:
+Allow: /
+
+
+Sitemap: https://myredent.ru/sitemap.xml

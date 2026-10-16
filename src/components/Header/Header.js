@@ -1,4 +1,4 @@
-import logo from '../../image/logoza-ru-hd.svg';
+import logo from '../../image/logo-new.webp';
 import './Header.css';
 import call from '../../image/icons8-положить-трубку-50.png';
 
@@ -6,8 +6,12 @@ import call from '../../image/icons8-положить-трубку-50.png';
  * Универсальный компонент логотипа (можно использовать и в футере)
  */
 export function AppLogo({ className = '' }) {
+    const handleClick = (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
   return (
-    <a href="#" className={`app-logo${className ? ' ' + className : ''}`}>
+    <a href="#top" onClick={handleClick} className={`app-logo${className ? ' ' + className : ''}`}>
       <img className="app-logo__img" src={logo} alt="Логотип" />
     </a>
   );

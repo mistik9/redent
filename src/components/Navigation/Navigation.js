@@ -3,12 +3,10 @@ import "./Navigation.css"
 import AnchorLink from "react-anchor-link-smooth-scroll";
 
 
-function Navigation({ }) {
-
+function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-
-   function toggleMenu() {
+  function toggleMenu() {
     setIsMenuOpen((prev) => !prev);
   }
 
@@ -16,14 +14,10 @@ function Navigation({ }) {
     setIsMenuOpen(false)
   }
 
-
-
   return (
-
-
     <nav className="nav">
       <div className={!isMenuOpen ? "nav__list nav__list_hide  " : "nav__list"}>
-       
+
         <AnchorLink href="#about" className="nav__list-item" onClick={closeMenu}>
           О клинике
         </AnchorLink>
@@ -33,7 +27,7 @@ function Navigation({ }) {
         <AnchorLink href="#service" className="nav__list-item" onClick={closeMenu}>
           Услуги
         </AnchorLink>
-        <AnchorLink href="#price" className="nav__list-item"   onClick={closeMenu}>
+        <AnchorLink href="#price" className="nav__list-item" onClick={closeMenu}>
           Стоимость услуг
         </AnchorLink>
         <AnchorLink href="#reviews" className="nav__list-item" onClick={closeMenu}>

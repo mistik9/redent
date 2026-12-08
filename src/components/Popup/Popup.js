@@ -1,6 +1,6 @@
 import React from "react";
 import "./Popup.css";
-import logo from "../../image/logoza-ru-hd.svg";
+import logo from "../../image/logo-new.webp";
 
 function Popup({isOpen,  onClose }) {
 

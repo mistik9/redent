@@ -1,5 +1,3 @@
-
-
 .app-logo {
   display: flex;
   align-items: center;
@@ -74,15 +72,19 @@
   border-radius: 24px;
   text-decoration: none;
   color: #fff;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 600;
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  height: 44px;
+  min-height: 44px;
   max-width: 150px;
-  line-height: 44px;
-  padding: 0 28px;
-  white-space: nowrap;
+  width: 100%;
+  line-height: 1.2;
+  padding: 8px 12px;
+  white-space: normal;
+  word-break: break-word;
   background: linear-gradient(284deg, #3e4b94, #43a1d0);
   box-shadow: 0 3px 22px 0 rgb(67 161 208 / 18%), 0 2px 8px 0 rgb(62 75 148 / 12%), 0 1.5px 4px 0 rgb(0 0 0 / 10%);
   transition: background 0.3s, box-shadow 0.3s, transform 0.12s;
@@ -136,22 +138,20 @@
     padding: 10px 8px;
     min-height: 56px;
   }
- 
+
   .app-contacts {
-       font-size: 0.8rem;
-       grid-row-start: 2;
+    font-size: 0.8rem;
+    grid-row-start: 2;
   }
   .app-btn {
-    max-width: 110px;
-    font-size: 14px;
-    padding: 0 18px;
-    height: 40px;
-    line-height: 40px;
-   
+    max-width: 130px;
+    font-size: 13px;
+    padding: 6px 10px;
+    min-height: 40px;
   }
   .app-schedule {
-     font-size: 14px;
-     grid-row-start: 2;
+    font-size: 14px;
+    grid-row-start: 2;
   }
 }
 
@@ -165,9 +165,10 @@
   }
 
   .app-btn {
-    font-size: 13px;
-    padding: 0 10px;
-
+    max-width: 110px;
+    font-size: 12px;
+    padding: 6px 8px;
+    min-height: 36px;
   }
   .app-schedule__item {
     font-size: 0.75rem;

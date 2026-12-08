@@ -1,38 +1,32 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { FaArrowCircleUp } from 'react-icons/fa';
-import "./ScrollBtn.css"
+import "./ScrollBtn.css";
+
+export function scrollToTop(behavior = 'smooth') {
+  window.scrollTo({ top: 0, behavior });
+}
 
 
-function ScrollButton() {
+function ScrollButton({ threshold = 300 }) {
+  const [visible, setVisible] = useState(false);
 
-  const [visible, setVisible] = useState(false)
-
-  function toggleVisible() {
-    const scrolled = document.documentElement.scrollTop;
-    if (scrolled > 300) {
-      setVisible(true)
+  useEffect(() => {
+    function toggleVisible() {
+      setVisible(document.documentElement.scrollTop > threshold);
     }
-    else if (scrolled <= 300) {
-      setVisible(false)
-    }
-  };
+
+    window.addEventListener('scroll', toggleVisible);
+    return () => window.removeEventListener('scroll', toggleVisible);
+  }, [threshold]);
 
   function scrollToTop() {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
-    });
-  };
-
-  window.addEventListener('scroll', toggleVisible);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 
   return (
-
-    <button className='button'>
-      <FaArrowCircleUp onClick={scrollToTop}
-        style={{ display: visible ? 'block' : 'none' }} />
+    <button className="button" style={{ display: visible ? 'block' : 'none' }}>
+      <FaArrowCircleUp onClick={() => scrollToTop('smooth')} />
     </button>
-
   );
 }
 

@@ -1,15 +1,21 @@
 import React from 'react';
-import { hydrateRoot, createRoot } from 'react-dom/client';
-import './index.css';
+import { createRoot, hydrateRoot } from 'react-dom/client';
+import { HashRouter } from 'react-router-dom';
 import App from './App';
-
+import './index.css';
 
 const rootElement = document.getElementById('root');
 
+const app = (
+  <HashRouter>
+    <App />
+  </HashRouter>
+);
+
 if (rootElement.hasChildNodes()) {
-  hydrateRoot(rootElement, <App />);
+  hydrateRoot(rootElement, app);
 } else {
-  createRoot(rootElement).render(<App />);
+  createRoot(rootElement).render(app);
 }
 
 

@@ -1,10 +1,10 @@
 .footer {
   display: grid;
   grid-template-columns: repeat(5, auto);
-    padding: 16px 32px;
+  padding: 16px 32px;
   gap: 40px;
   align-items: center;
-  justify-items: center;
+
 }
 
 @media screen and (max-width: 1100px) {
@@ -21,5 +21,26 @@
     gap: 8px;
 
   }
-  
+
+}
+
+.footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  width: 100%;
+  justify-content: flex-start;
+  font-size: 13px;
+}
+
+.footer__legal-link {
+  color: inherit;
+  opacity: 0.7;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.footer__legal-link:hover {
+  opacity: 1;
 }
